@@ -1,0 +1,2686 @@
+{
+ "_meta": {
+  "generator": "Claude у локальній сесії (текст сторінок)",
+  "prompt_version": 4,
+  "generated": "2026-12-24",
+  "text_sha256": "e36b2529275aff788024f17c85e7c5b9ed2c2d68a540815ad208e80b2650b6d1"
+ },
+ "pages": {
+  "1": {
+   "kind": "cover",
+   "title": "Англійська мова, 7 клас. Обкладинка",
+   "points": [
+    "Підручник написали Оксана та Крістіна Карпюк."
+   ]
+  },
+  "2": {
+   "kind": "text",
+   "title": "Countries, Capitals and Languages",
+   "points": [
+    "Таблиця показує прапори, країни, столиці та мови.",
+    "Столиця Австралії — Канберра, а Канади — Оттава.",
+    "В Індії розмовляють гінді та англійською, у Канаді — англійською та французькою.",
+    "У Бразилії державна мова португальська."
+   ]
+  },
+  "3": {
+   "kind": "empty",
+   "title": "Титульна сторінка",
+   "points": [
+    "Підручник вийшов у видавництві «Астон» 2024 року.",
+    "До книжки є аудіосупровід."
+   ]
+  },
+  "4": {
+   "kind": "toc",
+   "title": "Contents: Vocabulary and Grammar",
+   "points": [
+    "У підручнику вісім розділів і вступна частина Starter.",
+    "Наприкінці є словник і таблиця неправильних дієслів."
+   ]
+  },
+  "5": {
+   "kind": "toc",
+   "title": "Contents: Skills",
+   "points": [
+    "У кожному розділі є читання, слухання, говоріння та письмо."
+   ]
+  },
+  "6": {
+   "kind": "exercises",
+   "title": "Starter. Back to School — Reason to Be Happy or Sad?",
+   "points": [
+    "Успіху в навчанні допомагають розклад, нотатки та активне життя поза школою."
+   ],
+   "terms": [
+    {
+     "term": "schedule",
+     "def": "розклад"
+    },
+    {
+     "term": "to take notes",
+     "def": "робити нотатки"
+    }
+   ]
+  },
+  "7": {
+   "kind": "intro",
+   "title": "Unit 1. In and Out of School",
+   "points": [
+    "Розділ присвячено захопленням, шкільним клубам і святам.",
+    "У граматиці — питання в Present Simple та Present Continuous."
+   ]
+  },
+  "8": {
+   "kind": "text",
+   "title": "Unit 1. Life After School",
+   "points": [
+    "Гуртки допомагають розвивати захоплення та знаходити друзів.",
+    "Едді співав у шкільному хорі, а тепер хоче грати на барабанах у гурті.",
+    "Аделін малює комікси, а її друзі пишуть до них історії."
+   ],
+   "terms": [
+    {
+     "term": "extracurricular activities",
+     "def": "позакласні заняття"
+    },
+    {
+     "term": "to fit in",
+     "def": "пасувати, вписуватися"
+    }
+   ]
+  },
+  "9": {
+   "kind": "text",
+   "title": "Unit 1. Life After School: Words",
+   "points": [
+    "Марко фотографує для шкільного блогу, а редактором там є вчитель англійської.",
+    "Ян уже три роки ходить до наукового клубу й любить досліди.",
+    "Клуб Яна збирається тричі на тиждень після уроків."
+   ],
+   "terms": [
+    {
+     "term": "passion",
+     "def": "пристрасть, захоплення"
+    },
+    {
+     "term": "to collect",
+     "def": "збирати"
+    },
+    {
+     "term": "to combine",
+     "def": "поєднувати"
+    },
+    {
+     "term": "editor",
+     "def": "редактор"
+    }
+   ]
+  },
+  "10": {
+   "kind": "text",
+   "title": "Unit 1. Vocabulary: People and Interests",
+   "points": [
+    "Людей можна описати за тим, що вони люблять.",
+    "Для театрального гуртка корисно бути емоційним і впевненим.",
+    "Активним людям підійде танцювальний або спортивний клуб."
+   ],
+   "terms": [
+    {
+     "term": "bookworm",
+     "def": "книголюб, «книжковий черв'як»"
+    },
+    {
+     "term": "chatterbox",
+     "def": "балакун"
+    },
+    {
+     "term": "computer geek",
+     "def": "комп'ютерний фанат"
+    },
+    {
+     "term": "dynamo",
+     "def": "дуже активна людина"
+    },
+    {
+     "term": "music addict",
+     "def": "меломан"
+    }
+   ]
+  },
+  "11": {
+   "kind": "text",
+   "title": "Unit 1. Reading: Special Days at School",
+   "points": [
+    "День знань святкують 1 вересня, коли починається навчальний рік.",
+    "На святі директор школи вітає всіх і виголошує промову.",
+    "День учителя — міжнародне свято, учні дарують учителям квіти."
+   ],
+   "terms": [
+    {
+     "term": "headteacher",
+     "def": "директор школи"
+    },
+    {
+     "term": "to make a speech",
+     "def": "виголосити промову"
+    }
+   ]
+  },
+  "12": {
+   "kind": "text",
+   "title": "Unit 1. Reading: Anniversary and Graduation",
+   "points": [
+    "Річниця школи — день, коли її заснували.",
+    "Випускний день зазвичай буває в червні.",
+    "Випускники радіють літу, але сумують за друзями та вчителями.",
+    "Традиції в різних школах відрізняються, а святковий настрій спільний."
+   ],
+   "terms": [
+    {
+     "term": "anniversary",
+     "def": "річниця"
+    },
+    {
+     "term": "graduation",
+     "def": "випуск зі школи"
+    },
+    {
+     "term": "to vary",
+     "def": "відрізнятися"
+    },
+    {
+     "term": "to dedicate",
+     "def": "присвячувати"
+    }
+   ]
+  },
+  "13": {
+   "kind": "exercises",
+   "title": "Unit 1. Reading: School Celebrations",
+   "points": [
+    "Відповідаючи на запитання до тексту, шукають у ньому ключові слова."
+   ]
+  },
+  "14": {
+   "kind": "text",
+   "title": "Unit 1. Grammar: Present Simple vs Present Continuous",
+   "points": [
+    "Present Simple описує звички й факти, Present Continuous — те, що відбувається зараз.",
+    "Дієслова think, believe, remember у значенні думки не вживають у Continuous.",
+    "Tag question ставлять наприкінці речення, щоб перевірити інформацію.",
+    "Після ствердження хвостик заперечний, після заперечення — ствердний."
+   ],
+   "formulas": [
+    "You like English, don't you?",
+    "We don't have music lessons today, do we?"
+   ]
+  },
+  "15": {
+   "kind": "text",
+   "title": "Unit 1. Grammar: Tag Questions",
+   "points": [
+    "У Present Continuous хвостик утворюють за допомогою am, is, are.",
+    "У хвостику завжди вживають займенник, а не ім'я.",
+    "Для I am хвостик особливий: aren't I."
+   ],
+   "formulas": [
+    "The kids are playing, aren't they?",
+    "I'm dreaming, aren't I?"
+   ]
+  },
+  "16": {
+   "kind": "exercises",
+   "title": "Unit 1. Listening: Getting Ready for an Event",
+   "points": [],
+   "terms": [
+    {
+     "term": "event",
+     "def": "подія"
+    },
+    {
+     "term": "guys",
+     "def": "хлопці, друзі"
+    },
+    {
+     "term": "to be stuck in",
+     "def": "застрягти в чомусь"
+    },
+    {
+     "term": "to have in mind",
+     "def": "мати на увазі"
+    }
+   ]
+  },
+  "17": {
+   "kind": "text",
+   "title": "Unit 1. Vocabulary: make, give, hold, perform",
+   "points": [
+    "Прикрасу чи презентацію роблять: to make a decoration, a presentation.",
+    "Подарунок, приз або сюрприз дарують: to give a present, a prize, a surprise.",
+    "Концерт, виставку чи змагання проводять: to hold a concert, an exhibition.",
+    "П'єсу, танець або пісню виконують: to perform a play, a dance, a song."
+   ]
+  },
+  "18": {
+   "kind": "text",
+   "title": "Unit 1. Grammar: Wh-questions",
+   "points": [
+    "Питальні слова допомагають дізнатися більше: who, what, which, where, when, why.",
+    "У Present Simple після питального слова ставлять do або does.",
+    "У Present Continuous після питального слова ставлять am, is, are.",
+    "Якщо who є підметом, do чи does не потрібні."
+   ],
+   "formulas": [
+    "Who draws? (не Who does draw?)",
+    "Why are you smiling?"
+   ]
+  },
+  "19": {
+   "kind": "exercises",
+   "title": "Unit 1. Grammar: Questions About a Picture",
+   "points": [
+    "Описуючи малюнок, уживають Present Continuous."
+   ],
+   "formulas": [
+    "What are they doing? — They're making decorations."
+   ]
+  },
+  "20": {
+   "kind": "text",
+   "title": "Unit 1. Speaking: Expressing Opinion",
+   "points": [
+    "Свою думку починають словами I think, I believe, I suppose, In my opinion.",
+    "Після думки варто пояснити причину словом because.",
+    "Щоб не погодитися, кажуть I don't want to, because."
+   ],
+   "terms": [
+    {
+     "term": "survey",
+     "def": "опитування"
+    },
+    {
+     "term": "to sign up for",
+     "def": "записатися на"
+    },
+    {
+     "term": "to be into",
+     "def": "захоплюватися"
+    }
+   ]
+  },
+  "21": {
+   "kind": "text",
+   "title": "Unit 1. Speaking: Club Ads",
+   "points": [
+    "Науковий клуб збирається щосереди й запрошує тих, хто любить досліди.",
+    "Театральний гурток працює в понеділок і четвер.",
+    "Літературний клуб зустрічається в п'ятницю у шкільній бібліотеці.",
+    "Спортивний клуб шукає нових футболістів для команди школи."
+   ],
+   "terms": [
+    {
+     "term": "tiring",
+     "def": "виснажливий"
+    },
+    {
+     "term": "awful",
+     "def": "жахливий"
+    }
+   ]
+  },
+  "22": {
+   "kind": "text",
+   "title": "Unit 1. Writing: A Special Day at School",
+   "points": [
+    "У школі Кейт у США після випускного влаштовують великі танці для всіх.",
+    "Школа Пауло в Італії відсвяткувала сторіччя промовою та вечіркою.",
+    "В англійській школі Тома вчителям дарують саморобні листівки.",
+    "У блозі описують традиції кожного свята окремо."
+   ],
+   "terms": [
+    {
+     "term": "prom",
+     "def": "випускний бал"
+    },
+    {
+     "term": "ceremony",
+     "def": "церемонія"
+    }
+   ]
+  },
+  "23": {
+   "kind": "exercises",
+   "title": "Unit 1. Look Back: Grammar and Words",
+   "points": [
+    "Повторюємо теперішні часи, хвостики й питальні слова."
+   ]
+  },
+  "24": {
+   "kind": "exercises",
+   "title": "Unit 1. Look Back: Clubs of Bolton Middle School",
+   "points": [
+    "Усі клуби школи збираються о 4:30, одразу після уроків."
+   ],
+   "terms": [
+    {
+     "term": "to be keen on",
+     "def": "захоплюватися"
+    },
+    {
+     "term": "to be good at",
+     "def": "добре вміти"
+    },
+    {
+     "term": "to be fond of",
+     "def": "любити"
+    }
+   ]
+  },
+  "25": {
+   "kind": "exercises",
+   "title": "Unit 1. Look Back: My Dream School Event",
+   "points": [
+    "Школи часто влаштовують виставки робіт учнів і концерти."
+   ],
+   "terms": [
+    {
+     "term": "annual",
+     "def": "щорічний"
+    },
+    {
+     "term": "to advertise",
+     "def": "рекламувати"
+    }
+   ]
+  },
+  "26": {
+   "kind": "exercises",
+   "title": "Unit 1. Self-Check",
+   "points": [
+    "Повторюємо слова про школу, хвостики та питання в теперішніх часах."
+   ]
+  },
+  "27": {
+   "kind": "intro",
+   "title": "Unit 2. Do Your Chores",
+   "points": [
+    "Розділ присвячено домашнім обов'язкам і побутовій техніці.",
+    "У граматиці — питання в Past Simple та Past Continuous."
+   ]
+  },
+  "28": {
+   "kind": "text",
+   "title": "Unit 2. Radio for Kids: Amanda's Interview",
+   "points": [
+    "Щороку радіо обирає найкращу дитину навчального року.",
+    "Аманда зранку розносить газети, а після школи допомагає в крамниці.",
+    "Вона допомагає мамі й заощаджує гроші на комп'ютер."
+   ],
+   "terms": [
+    {
+     "term": "to deliver",
+     "def": "доставляти"
+    },
+    {
+     "term": "to earn",
+     "def": "заробляти"
+    },
+    {
+     "term": "to save",
+     "def": "заощаджувати"
+    },
+    {
+     "term": "divorced",
+     "def": "розлучений"
+    },
+    {
+     "term": "garbage",
+     "def": "сміття"
+    }
+   ]
+  },
+  "29": {
+   "kind": "text",
+   "title": "Unit 2. Amanda's Chores. Song “Do It Now”",
+   "points": [
+    "Аманда з мамою ділять хатні справи між собою.",
+    "Мама готує, прасує та миє посуд, а Аманда прибирає, пилососить і виносить сміття.",
+    "За покупками вони ходять разом, і Аманді це подобається.",
+    "У пісні радять не відкладати справ на завтра."
+   ],
+   "terms": [
+    {
+     "term": "to split the chores",
+     "def": "ділити хатні справи"
+    },
+    {
+     "term": "to delay",
+     "def": "відкладати"
+    }
+   ]
+  },
+  "30": {
+   "kind": "text",
+   "title": "Unit 2. Vocabulary: Household Chores",
+   "points": [
+    "Багато назв хатніх справ починаються з do: do the ironing, do the hoovering.",
+    "Частоту дії показують слова always, usually, sometimes, never.",
+    "Про обов'язки питають зі словом who."
+   ],
+   "terms": [
+    {
+     "term": "to sweep the floor",
+     "def": "підмітати підлогу"
+    },
+    {
+     "term": "to mop the floor",
+     "def": "мити підлогу"
+    },
+    {
+     "term": "to do the washing-up",
+     "def": "мити посуд"
+    },
+    {
+     "term": "to air the room",
+     "def": "провітрювати кімнату"
+    }
+   ],
+   "formulas": [
+    "Who waters the plants at your home?"
+   ]
+  },
+  "31": {
+   "kind": "text",
+   "title": "Unit 2. Reading: DIY and Jane's Blog",
+   "points": [
+    "Британці часто самі ремонтують і поліпшують свої домівки у вихідні.",
+    "Хатні справи допомагають родині підтримувати порядок удома.",
+    "Зазвичай кожен член родини має свій обов'язок.",
+    "У родині Джейн залишають одне одному записки, щоб нічого не забути."
+   ],
+   "terms": [
+    {
+     "term": "DIY (Do It Yourself)",
+     "def": "зроби сам"
+    },
+    {
+     "term": "repair",
+     "def": "ремонт"
+    },
+    {
+     "term": "to admit",
+     "def": "визнавати"
+    }
+   ]
+  },
+  "32": {
+   "kind": "text",
+   "title": "Unit 2. Reading: Morning at Jane's Home",
+   "points": [
+    "Мама Джейн готує сніданок, а сестра нарізає хліб і заварює чай.",
+    "Тато добре готує каву, але сама Джейн п'є лише чай.",
+    "Після сніданку сестра кладе посуд у посудомийну машину.",
+    "Мама лишається вдома, де завжди є якась робота."
+   ],
+   "terms": [
+    {
+     "term": "frying pan",
+     "def": "сковорода"
+    },
+    {
+     "term": "pot",
+     "def": "каструля"
+    },
+    {
+     "term": "kettle",
+     "def": "чайник для окропу"
+    },
+    {
+     "term": "tablecloth",
+     "def": "скатертина"
+    },
+    {
+     "term": "dishwasher",
+     "def": "посудомийна машина"
+    }
+   ]
+  },
+  "33": {
+   "kind": "exercises",
+   "title": "Unit 2. Reading: Tips for New Words",
+   "points": [
+    "Текст можна зрозуміти, навіть якщо знаєш не всі слова.",
+    "Значення слова спершу вгадують із контексту, а потім перевіряють у словнику.",
+    "Нові слова варто записувати й учити щотижня."
+   ]
+  },
+  "34": {
+   "kind": "text",
+   "title": "Unit 2. Grammar: Past Simple Questions",
+   "points": [
+    "Питання будують так: питальне слово, did, підмет, дієслово в початковій формі.",
+    "З was і were допоміжне did не потрібне.",
+    "У вірші тато сам порається вдома, доки мами немає."
+   ],
+   "formulas": [
+    "When did you come home?",
+    "Where were you last Saturday?"
+   ]
+  },
+  "35": {
+   "kind": "exercises",
+   "title": "Unit 2. Grammar: Subject Questions",
+   "points": [
+    "Якщо питають про підмет, did не вживають, а дієслово ставлять у минулому часі."
+   ],
+   "formulas": [
+    "Who swept the floor?",
+    "What happened yesterday?"
+   ]
+  },
+  "36": {
+   "kind": "exercises",
+   "title": "Unit 2. Listening: Alan's Family",
+   "points": [],
+   "terms": [
+    {
+     "term": "to share the chores",
+     "def": "розподіляти хатні справи"
+    },
+    {
+     "term": "to clear the table",
+     "def": "прибирати зі столу"
+    },
+    {
+     "term": "to lay the table",
+     "def": "накривати на стіл"
+    },
+    {
+     "term": "to get on with",
+     "def": "ладнати з кимось"
+    }
+   ]
+  },
+  "37": {
+   "kind": "text",
+   "title": "Unit 2. Vocabulary: Electrical Appliances",
+   "points": [
+    "Щоб сказати, для чого потрібен прилад, кажуть: We use ... for ...",
+    "Прилад вмикають: switch on або turn on.",
+    "Прилад вимикають: switch off або turn off."
+   ],
+   "terms": [
+    {
+     "term": "appliance",
+     "def": "прилад"
+    },
+    {
+     "term": "hairdryer",
+     "def": "фен"
+    },
+    {
+     "term": "vacuum cleaner",
+     "def": "пилосос"
+    },
+    {
+     "term": "washing machine",
+     "def": "пральна машина"
+    },
+    {
+     "term": "oven",
+     "def": "духовка"
+    }
+   ]
+  },
+  "38": {
+   "kind": "text",
+   "title": "Unit 2. Grammar: Past Continuous Questions",
+   "points": [
+    "Past Continuous описує дію, що тривала в певний момент минулого.",
+    "Питання будують так: питальне слово, was або were, підмет, дієслово з -ing.",
+    "У питанні до підмета після who чи what одразу йде was або were."
+   ],
+   "formulas": [
+    "What were you doing at 8 pm yesterday?",
+    "Who was hoovering at that time?"
+   ]
+  },
+  "39": {
+   "kind": "exercises",
+   "title": "Unit 2. Speaking: Sharing the Chores",
+   "points": [
+    "У розмові розпитують, що вже зроблено, а що ще треба зробити."
+   ],
+   "terms": [
+    {
+     "term": "sticky note",
+     "def": "клейка записка"
+    },
+    {
+     "term": "to fix",
+     "def": "лагодити"
+    }
+   ]
+  },
+  "40": {
+   "kind": "exercises",
+   "title": "Unit 2. Writing: My Part in the Chores",
+   "points": [
+    "У блозі пишуть, які справи ти робиш і як до них ставишся."
+   ],
+   "terms": [
+    {
+     "term": "attitude",
+     "def": "ставлення"
+    },
+    {
+     "term": "lazybones",
+     "def": "ледар"
+    }
+   ]
+  },
+  "41": {
+   "kind": "exercises",
+   "title": "Unit 2. Look Back: Words",
+   "points": [
+    "Слово homework поєднують із do, а mess — із make."
+   ]
+  },
+  "42": {
+   "kind": "exercises",
+   "title": "Unit 2. Look Back: Wh-questions",
+   "points": [
+    "Перш ніж ставити питання, визначають час дії у відповіді."
+   ]
+  },
+  "43": {
+   "kind": "exercises",
+   "title": "Unit 2. Look Back: The Robot of My Dream",
+   "points": [
+    "Описуючи робота, розповідають про вигляд, уміння й користь удома."
+   ]
+  },
+  "44": {
+   "kind": "exercises",
+   "title": "Unit 2. Self-Check",
+   "points": [
+    "Повторюємо сталі вислови про хатні справи та питання в минулих часах."
+   ]
+  },
+  "45": {
+   "kind": "intro",
+   "title": "Unit 3. Are You Ready to Cook?",
+   "points": [
+    "Розділ присвячено кухні, приготуванню їжі та поведінці за столом.",
+    "У граматиці — питання в Present Perfect."
+   ]
+  },
+  "46": {
+   "kind": "text",
+   "title": "Unit 3. Your Table Manners Show Who You Are",
+   "points": [
+    "Ввічливість допомагає здобути повагу й краще спілкуватися.",
+    "Колись люди їли руками, доки не винайшли кухонне приладдя.",
+    "Сьогодні готувати допомагає техніка: плита, холодильник, блендер, тостер."
+   ],
+   "terms": [
+    {
+     "term": "utensil",
+     "def": "кухонне приладдя"
+    },
+    {
+     "term": "respect",
+     "def": "повага"
+    },
+    {
+     "term": "to expect",
+     "def": "очікувати"
+    },
+    {
+     "term": "to consider",
+     "def": "вважати"
+    }
+   ]
+  },
+  "47": {
+   "kind": "text",
+   "title": "Unit 3. Table Manners Around the World",
+   "points": [
+    "В Європі їдять виделкою та ножем, а в Азії — переважно паличками.",
+    "В Індії та Бангладеш є традиція їсти, сидячи на підлозі.",
+    "Навіть у різних родинах правила за столом відрізняються.",
+    "Поведінка за столом показує, яка ти людина."
+   ],
+   "terms": [
+    {
+     "term": "chopsticks",
+     "def": "палички для їжі"
+    },
+    {
+     "term": "napkin",
+     "def": "серветка"
+    }
+   ]
+  },
+  "48": {
+   "kind": "text",
+   "title": "Unit 3. Comments on Table Manners",
+   "points": [
+    "Карлос із Бразилії вважає, що яблуко можна їсти чистими руками.",
+    "Тедж з Індії нагадує, що різні народи їдять по-різному.",
+    "Вільяма з Уельсу дратує, коли мама змушує його їсти м'ясо з ножем."
+   ],
+   "terms": [
+    {
+     "term": "polite",
+     "def": "ввічливий"
+    },
+    {
+     "term": "impolite",
+     "def": "неввічливий"
+    }
+   ]
+  },
+  "49": {
+   "kind": "text",
+   "title": "Unit 3. Vocabulary: Kitchen Items",
+   "points": [
+    "Призначення речі пояснюють так: It is used to ... або We use it to ...",
+    "Кухонні речі поділяють на електричні та неелектричні.",
+    "Міксер, блендер і тостер працюють від електрики, а віничок і терка — ні."
+   ],
+   "terms": [
+    {
+     "term": "whisk",
+     "def": "віничок"
+    },
+    {
+     "term": "grater",
+     "def": "терка"
+    },
+    {
+     "term": "chopping board",
+     "def": "дошка для нарізання"
+    },
+    {
+     "term": "ladle",
+     "def": "ополоник"
+    },
+    {
+     "term": "saucepan",
+     "def": "каструля"
+    }
+   ]
+  },
+  "50": {
+   "kind": "text",
+   "title": "Unit 3. Reading: Food Artist",
+   "points": [
+    "У дитинстві герой не любив їсти, але любив гратися з їжею.",
+    "Броколі здавалися йому лісом, а виделка — пензлем.",
+    "Тепер він оздоблює столи й вирізає фігури з фруктів та овочів."
+   ],
+   "terms": [
+    {
+     "term": "to carve",
+     "def": "вирізати, різьбити"
+    },
+    {
+     "term": "canvas",
+     "def": "полотно"
+    }
+   ]
+  },
+  "51": {
+   "kind": "text",
+   "title": "Unit 3. Reading: Food Art as a Job",
+   "points": [
+    "Митець робить скульптури з рису, шоколаду, макаронів і печива.",
+    "Він готує не лише для багатих, а й для друзів та родини.",
+    "Фотографії страв він використовує, щоб рекламувати свою роботу."
+   ],
+   "terms": [
+    {
+     "term": "to hire",
+     "def": "наймати"
+    },
+    {
+     "term": "to promote",
+     "def": "просувати, рекламувати"
+    },
+    {
+     "term": "to wonder",
+     "def": "цікавитися, дивуватися"
+    }
+   ]
+  },
+  "52": {
+   "kind": "text",
+   "title": "Unit 3. Grammar: Present Perfect",
+   "points": [
+    "Present Perfect показує минулу дію, результат якої важливий зараз.",
+    "Його вживають і для станів, що почалися в минулому й ще тривають.",
+    "Час утворюють за допомогою have або has і третьої форми дієслова.",
+    "Тривалість показують слова for, since, how long."
+   ],
+   "formulas": [
+    "Tom has baked a cake, so we have dessert.",
+    "This mixer hasn't worked for a long time."
+   ]
+  },
+  "53": {
+   "kind": "exercises",
+   "title": "Unit 3. Listening: A Salad Recipe",
+   "points": [],
+   "terms": [
+    {
+     "term": "vinegar",
+     "def": "оцет"
+    },
+    {
+     "term": "dill",
+     "def": "кріп"
+    },
+    {
+     "term": "to squeeze",
+     "def": "вичавлювати"
+    },
+    {
+     "term": "to pour",
+     "def": "лити"
+    },
+    {
+     "term": "to cool down",
+     "def": "охолоджуватися"
+    }
+   ]
+  },
+  "54": {
+   "kind": "exercises",
+   "title": "Unit 3. Listening: Warm Salmon Salad",
+   "points": [
+    "У салат кладуть помідори, цибулю, смаженого лосося та орегано.",
+    "A coffee cup — це чашка для кави, а a cup of coffee — чашка з кавою."
+   ]
+  },
+  "55": {
+   "kind": "text",
+   "title": "Unit 3. Vocabulary: Cooking Verbs",
+   "points": [
+    "Bake кажуть про випічку, а roast — про м'ясо й овочі в духовці.",
+    "Boil — варити у воді, а fry — смажити, зазвичай на олії.",
+    "Stir — мішати ложкою, а blend — змішувати віничком або блендером."
+   ],
+   "terms": [
+    {
+     "term": "to chop",
+     "def": "нарізати дрібно"
+    },
+    {
+     "term": "to add",
+     "def": "додавати"
+    }
+   ]
+  },
+  "56": {
+   "kind": "text",
+   "title": "Unit 3. Grammar: Wh-questions in the Present Perfect",
+   "points": [
+    "Питання будують так: питальне слово, have або has, підмет, третя форма дієслова.",
+    "У питанні до підмета після who одразу йде has.",
+    "Слово when з Present Perfect не вживають, для нього потрібен Past Simple."
+   ],
+   "formulas": [
+    "Where has she gone?",
+    "When did he leave?"
+   ]
+  },
+  "57": {
+   "kind": "exercises",
+   "title": "Unit 3. Speaking: The Broken Blender",
+   "points": [
+    "У розмові Дейв хотів скористатися блендером, який зламала Енні."
+   ],
+   "terms": [
+    {
+     "term": "gadget",
+     "def": "пристрій"
+    },
+    {
+     "term": "mess",
+     "def": "безлад"
+    }
+   ]
+  },
+  "58": {
+   "kind": "text",
+   "title": "Unit 3. Writing: Yummy Chicken",
+   "points": [
+    "Кейті любить курятину, бо це легке м'ясо.",
+    "Цю страву вона готує у вихідні, коли має більше часу.",
+    "Крильця змішують із медом і соєвим соусом, а потім смажать.",
+    "У рецепті спершу пишуть список складників, а потім кроки."
+   ],
+   "terms": [
+    {
+     "term": "ingredients",
+     "def": "складники"
+    },
+    {
+     "term": "tablespoon",
+     "def": "столова ложка"
+    }
+   ]
+  },
+  "59": {
+   "kind": "exercises",
+   "title": "Unit 3. Look Back: Present Perfect",
+   "points": [
+    "Перевіряємо, що показує речення: результат чи незавершений період."
+   ]
+  },
+  "60": {
+   "kind": "exercises",
+   "title": "Unit 3. Look Back: Cheese Toastie",
+   "points": [
+    "У рецепті сир запікають на хлібі, доки він не розтане."
+   ],
+   "terms": [
+    {
+     "term": "to melt",
+     "def": "танути"
+    },
+    {
+     "term": "crispy",
+     "def": "хрусткий"
+    }
+   ]
+  },
+  "61": {
+   "kind": "text",
+   "title": "Unit 3. The Most Popular Sweet in the World",
+   "points": [
+    "Колись шоколад був гірким напоєм.",
+    "Колумб привіз какао-боби до Іспанії, а популярним напій зробив Кортес.",
+    "Солодким шоколад став завдяки цукру та молоку.",
+    "Людей, які не можуть жити без шоколаду, називають «шокоголіками»."
+   ],
+   "terms": [
+    {
+     "term": "bitter",
+     "def": "гіркий"
+    },
+    {
+     "term": "cocoa beans",
+     "def": "какао-боби"
+    }
+   ]
+  },
+  "62": {
+   "kind": "exercises",
+   "title": "Unit 3. Self-Check",
+   "points": [
+    "Повторюємо кухонні слова, Present Perfect і питання в ньому."
+   ]
+  },
+  "63": {
+   "kind": "intro",
+   "title": "Unit 4. Traditions",
+   "points": [
+    "Розділ присвячено датам, святам і традиціям різних народів.",
+    "У граматиці — пасивний стан у Present Simple."
+   ]
+  },
+  "64": {
+   "kind": "text",
+   "title": "Unit 4. Culture and Traditions",
+   "points": [
+    "Традиція — це дія чи звичай, які повторюють із покоління в покоління.",
+    "Морріс — старовинний англійський народний танець у костюмах із дзвіночками.",
+    "В Уельсі на Великдень їдять булочки з хрестом із глазурі.",
+    "У Польщі ялинку прикрашають павучками, символами добра й достатку."
+   ],
+   "terms": [
+    {
+     "term": "to belong",
+     "def": "належати"
+    },
+    {
+     "term": "to receive",
+     "def": "отримувати"
+    }
+   ]
+  },
+  "65": {
+   "kind": "text",
+   "title": "Unit 4. Christmas in Different Countries",
+   "points": [
+    "В Австралії Різдво святкують улітку, часто на пляжі.",
+    "Там Санта зазвичай прибуває човном, а не саньми.",
+    "У Сирії дітям приносить подарунки наймолодший верблюд мудреців.",
+    "У Болівії на нічну службу беруть півнів, бо півень першим сповістив про народження Христа."
+   ]
+  },
+  "66": {
+   "kind": "text",
+   "title": "Unit 4. Vocabulary: Talking About Dates",
+   "points": [
+    "Дату читають порядковим числівником: the first of January.",
+    "Рік 1995 читають двома частинами: nineteen ninety-five.",
+    "Рік 2017 читають так: two thousand and seventeen.",
+    "Перед датою вживають прийменник on, а перед роком — in."
+   ],
+   "formulas": [
+    "His birthday is on the tenth of May."
+   ]
+  },
+  "67": {
+   "kind": "text",
+   "title": "Unit 4. Reading: New Year Around the World",
+   "points": [
+    "Новорічні традиції пов'язані з надією на щастя, кохання чи достаток.",
+    "У Китаї фарбують двері червоним, бо це щасливий колір.",
+    "У Колумбії носять із собою валізу, щоб багато подорожувати."
+   ],
+   "terms": [
+    {
+     "term": "resolution",
+     "def": "новорічна обіцянка собі"
+    },
+    {
+     "term": "firework display",
+     "def": "феєрверк"
+    },
+    {
+     "term": "midnight",
+     "def": "північ"
+    }
+   ]
+  },
+  "68": {
+   "kind": "text",
+   "title": "Unit 4. New Year Traditions",
+   "points": [
+    "В Іспанії опівночі з'їдають 12 виноградин — по одній на кожен місяць.",
+    "У Данії розбивають тарілки біля дверей сусідів, бажаючи їм удачі.",
+    "У Шотландії щастя приносить перший гість — високий темноволосий чоловік зі шматком вугілля."
+   ],
+   "terms": [
+    {
+     "term": "coal",
+     "def": "вугілля"
+    },
+    {
+     "term": "to represent",
+     "def": "символізувати"
+    },
+    {
+     "term": "doorstep",
+     "def": "поріг"
+    }
+   ]
+  },
+  "69": {
+   "kind": "text",
+   "title": "Unit 4. Grammar: Present Simple Passive",
+   "points": [
+    "Пасивний стан уживають, коли невідомо або неважливо, хто виконує дію.",
+    "Його утворюють так: am, is або are та третя форма дієслова.",
+    "Щоб назвати виконавця дії, додають by.",
+    "У питанні am, is, are ставлять перед підметом."
+   ],
+   "formulas": [
+    "This holiday is celebrated in many countries.",
+    "The letters are sent by robots every day."
+   ]
+  },
+  "70": {
+   "kind": "exercises",
+   "title": "Unit 4. Listening: Christmas and Hogmanay",
+   "points": [
+    "Hogmanay — назва новорічного вечора в Шотландії.",
+    "Опівночі там співають пісню Auld Lang Syne."
+   ],
+   "terms": [
+    {
+     "term": "evergreen",
+     "def": "вічнозелений"
+    },
+    {
+     "term": "fireplace",
+     "def": "камін"
+    },
+    {
+     "term": "to provide",
+     "def": "забезпечувати"
+    }
+   ]
+  },
+  "71": {
+   "kind": "exercises",
+   "title": "Unit 4. Vocabulary: Defining and Paraphrasing",
+   "points": [
+    "Невідоме слово можна пояснити: a person who, a place where, a thing that.",
+    "Про людину кажуть who, про місце — where, про день — when."
+   ]
+  },
+  "72": {
+   "kind": "text",
+   "title": "Unit 4. Grammar: Wh-questions in the Passive",
+   "points": [
+    "Після питального слова ставлять am, is або are, а потім підмет і третю форму дієслова.",
+    "Щоб дізнатися, хто виконує дію, питають by whom.",
+    "У питанні до підмета порядок слів не змінюється."
+   ],
+   "formulas": [
+    "What is it called?",
+    "By whom are presents given?"
+   ]
+  },
+  "73": {
+   "kind": "text",
+   "title": "Unit 4. Speaking: Thanksgiving Day",
+   "points": [
+    "День подяки святкують у США та Канаді, це родинне свято.",
+    "Англійські поселенці припливли 1620 року на кораблі Mayflower.",
+    "Індіанці навчили їх вирощувати їжу, полювати й рибалити.",
+    "Перший урожай святкували разом три дні.",
+    "Національним святом цей день оголосив Авраам Лінкольн."
+   ],
+   "terms": [
+    {
+     "term": "settler",
+     "def": "поселенець"
+    },
+    {
+     "term": "harvest",
+     "def": "урожай"
+    },
+    {
+     "term": "cranberry",
+     "def": "журавлина"
+    }
+   ]
+  },
+  "74": {
+   "kind": "text",
+   "title": "Unit 4. Writing: Easter and Lent",
+   "points": [
+    "Піст триває сорок днів перед Великоднем.",
+    "Напередодні посту в Британії печуть млинці.",
+    "Символи Великодня — кролик і писанки.",
+    "Перше речення абзацу каже, про що він, а решта додають подробиць."
+   ],
+   "terms": [
+    {
+     "term": "Lent",
+     "def": "Великий піст"
+    },
+    {
+     "term": "to give up",
+     "def": "відмовлятися від чогось"
+    }
+   ]
+  },
+  "75": {
+   "kind": "exercises",
+   "title": "Unit 4. Look Back: Holidays",
+   "points": [
+    "У Швеції день святої Люсії святкують 13 грудня зі свічками."
+   ]
+  },
+  "76": {
+   "kind": "text",
+   "title": "Unit 4. Mother's Day and Father's Day",
+   "points": [
+    "У США, Канаді та Австралії День матері — друга неділя травня.",
+    "Уперше його відзначили у США 1908 року завдяки Анні Джарвіс.",
+    "В Англії Материнська неділя буває приблизно за три тижні до Великодня.",
+    "День батька в США, Канаді та Англії святкують у червні, а в Австралії — у вересні."
+   ],
+   "terms": [
+    {
+     "term": "carnation",
+     "def": "гвоздика"
+    }
+   ]
+  },
+  "77": {
+   "kind": "exercises",
+   "title": "Unit 4. Look Back: The Holiday of My Dream",
+   "points": [
+    "Новорічна обіцянка — це рішення щось змінити в наступному році."
+   ],
+   "terms": [
+    {
+     "term": "custom",
+     "def": "звичай"
+    }
+   ]
+  },
+  "78": {
+   "kind": "exercises",
+   "title": "Unit 4. Self-Check",
+   "points": [
+    "Повторюємо пасивний стан і слова про свята.",
+    "У китайському календарі роки поділено на групи по 12, кожен має назву тварини."
+   ]
+  },
+  "79": {
+   "kind": "intro",
+   "title": "Unit 5. Sport from A to Z",
+   "points": [
+    "Розділ присвячено видам спорту, змаганням і спортсменам.",
+    "У граматиці — пасивний стан у Past Simple."
+   ]
+  },
+  "80": {
+   "kind": "text",
+   "title": "Unit 5. Sport News",
+   "points": [
+    "Спорт — це розвага, турбота про здоров'я і виклики водночас.",
+    "Збірна України з бодибілдингу 2022 року здобула 30 медалей на чемпіонаті світу.",
+    "Серед них було 18 золотих, 8 срібних і 4 бронзові.",
+    "Футболіст Федеріко Вальверде з Уругваю зіграв за «Реал» 150 матчів."
+   ],
+   "terms": [
+    {
+     "term": "challenge",
+     "def": "виклик"
+    },
+    {
+     "term": "to score a goal",
+     "def": "забити гол"
+    }
+   ]
+  },
+  "81": {
+   "kind": "text",
+   "title": "Unit 5. Sport News: Baseball and Boxing",
+   "points": [
+    "Команда Texas Rangers уперше виграла Світову серію з бейсболу.",
+    "Вона перемогла з рахунком 5:0.",
+    "Шейн Ф'юрі боїться, що його брат Тайсон покине бокс."
+   ],
+   "terms": [
+    {
+     "term": "to defeat",
+     "def": "перемагати"
+    },
+    {
+     "term": "championship",
+     "def": "чемпіонат"
+    },
+    {
+     "term": "to keep up with",
+     "def": "бути в курсі"
+    },
+    {
+     "term": "to turn out",
+     "def": "виявитися"
+    }
+   ]
+  },
+  "82": {
+   "kind": "text",
+   "title": "Unit 5. Comments on Sport News",
+   "points": [
+    "Ананді цікаво, чи не набридає Вальверде та сама футболка.",
+    "Анна пишається українськими бодибілдерами.",
+    "Рік — найбільший прихильник Тайсона Ф'юрі та сподівається, що той не покине боксу."
+   ],
+   "terms": [
+    {
+     "term": "to quit",
+     "def": "кидати, припиняти"
+    },
+    {
+     "term": "to be proud of",
+     "def": "пишатися"
+    }
+   ]
+  },
+  "83": {
+   "kind": "text",
+   "title": "Unit 5. Vocabulary: Sports",
+   "points": [
+    "Легка атлетика охоплює біг, метання та стрибки.",
+    "У велоболі м'яча ганяють на велосипедах.",
+    "Зорбінг — це спуск із гори у величезній кулі.",
+    "У підводний хокей грають дві команди по шість гравців."
+   ],
+   "terms": [
+    {
+     "term": "weightlifting",
+     "def": "важка атлетика"
+    },
+    {
+     "term": "wrestling",
+     "def": "боротьба"
+    },
+    {
+     "term": "athletics",
+     "def": "легка атлетика"
+    }
+   ]
+  },
+  "84": {
+   "kind": "text",
+   "title": "Unit 5. Reading: Olympic Games",
+   "points": [
+    "Олімпійські ігри почалися в Давній Греції.",
+    "Тепер вони відбуваються раз на чотири роки в різних країнах.",
+    "П'ять кілець на прапорі означають п'ять частин світу.",
+    "За перше місце дають золото, за друге — срібло, за третє — бронзу.",
+    "Найважливіше — не перемогти, а взяти участь."
+   ],
+   "terms": [
+    {
+     "term": "motto",
+     "def": "девіз"
+    }
+   ],
+   "formulas": [
+    "Faster, Higher, Stronger — Together"
+   ]
+  },
+  "85": {
+   "kind": "text",
+   "title": "Unit 5. Reading: Summer, Winter and Paralympic Games",
+   "points": [
+    "Сучасні літні Олімпійські ігри почалися 1896 року.",
+    "Перші зимові ігри відбулися у Франції 1924 року.",
+    "Паралімпійські ігри проводять для спортсменів з інвалідністю того самого року, що й Олімпійські.",
+    "Ігри об'єднують людей із різних країн."
+   ],
+   "terms": [
+    {
+     "term": "to compete",
+     "def": "змагатися"
+    },
+    {
+     "term": "rowing",
+     "def": "веслування"
+    },
+    {
+     "term": "to appear",
+     "def": "з'являтися"
+    }
+   ]
+  },
+  "86": {
+   "kind": "text",
+   "title": "Unit 5. Grammar: Past Simple Passive",
+   "points": [
+    "Цей час розповідає про минулу дію, коли виконавець невідомий або неважливий.",
+    "Його утворюють так: was або were та третя форма дієслова.",
+    "У питанні was або were ставлять перед підметом."
+   ],
+   "formulas": [
+    "The game was played yesterday.",
+    "Were the competitions cancelled? — No, they weren't."
+   ]
+  },
+  "87": {
+   "kind": "exercises",
+   "title": "Unit 5. Listening: Water Polo",
+   "points": [],
+   "terms": [
+    {
+     "term": "attacker",
+     "def": "нападник"
+    },
+    {
+     "term": "defender",
+     "def": "захисник"
+    },
+    {
+     "term": "goalkeeper",
+     "def": "воротар"
+    },
+    {
+     "term": "referee",
+     "def": "суддя"
+    },
+    {
+     "term": "whistle",
+     "def": "свисток"
+    },
+    {
+     "term": "foul",
+     "def": "порушення правил"
+    }
+   ]
+  },
+  "88": {
+   "kind": "text",
+   "title": "Unit 5. Vocabulary: Places and Equipment",
+   "points": [
+    "У баскетбол і теніс грають на майданчику, у футбол — на полі, у хокей — на ковзанці.",
+    "У тенісі потрібні ракетка, м'яч і сітка, а в хокеї — ключка й шайба.",
+    "У футбольному рахунку нуль читають як nil."
+   ],
+   "terms": [
+    {
+     "term": "court",
+     "def": "спортивний майданчик"
+    },
+    {
+     "term": "pitch",
+     "def": "футбольне поле"
+    },
+    {
+     "term": "rink",
+     "def": "ковзанка"
+    },
+    {
+     "term": "puck",
+     "def": "шайба"
+    }
+   ],
+   "formulas": [
+    "1:0 — one nil"
+   ]
+  },
+  "89": {
+   "kind": "text",
+   "title": "Unit 5. Vocabulary: Score and Verbs",
+   "points": [
+    "Play вживають з іграми: play tennis, play football.",
+    "Go вживають зі словами на -ing: go swimming, go skiing.",
+    "Do вживають з гімнастикою, карате, атлетикою: do gymnastics."
+   ],
+   "terms": [
+    {
+     "term": "half-time",
+     "def": "перерва між таймами"
+    },
+    {
+     "term": "final score",
+     "def": "остаточний рахунок"
+    },
+    {
+     "term": "to lead",
+     "def": "вести в рахунку"
+    }
+   ]
+  },
+  "90": {
+   "kind": "text",
+   "title": "Unit 5. Grammar: Wh-questions in the Past Passive",
+   "points": [
+    "Після питального слова ставлять was або were.",
+    "Коли питають про виконавця, наприкінці речення ставлять by.",
+    "Whose питає, кому належить річ, а which — котрий саме."
+   ],
+   "formulas": [
+    "When were the athletes interviewed?",
+    "Who were they defeated by?"
+   ]
+  },
+  "91": {
+   "kind": "text",
+   "title": "Unit 5. Speaking: Hockey and Swimming",
+   "points": [
+    "Джек уже два роки воротар шкільної хокейної команди.",
+    "Він хотів би спробувати підводний хокей.",
+    "Емі тричі на тиждень ходить у басейн, але підводний хокей вважає небезпечним."
+   ],
+   "terms": [
+    {
+     "term": "to be fond of",
+     "def": "любити, захоплюватися"
+    },
+    {
+     "term": "dangerous",
+     "def": "небезпечний"
+    }
+   ],
+   "formulas": [
+    "No way! — Нізащо!"
+   ]
+  },
+  "92": {
+   "kind": "exercises",
+   "title": "Unit 5. Speaking: Sports Clubs",
+   "points": [
+    "Про гурток розпитують, де й коли він працює та яке потрібне спорядження."
+   ],
+   "terms": [
+    {
+     "term": "equipment",
+     "def": "спорядження"
+    }
+   ]
+  },
+  "93": {
+   "kind": "text",
+   "title": "Unit 5. Writing: Lionel Messi",
+   "points": [
+    "Ліонель Мессі народився в аргентинському місті Росаріо 1987 року.",
+    "Грати у футбол він почав у п'ять років.",
+    "У 13 років його запросили до академії «Барселони», і він переїхав до Іспанії.",
+    "Він увійшов до Книги рекордів Гіннеса, забивши 91 гол за календарний рік."
+   ],
+   "terms": [
+    {
+     "term": "to notice",
+     "def": "помічати"
+    }
+   ]
+  },
+  "94": {
+   "kind": "exercises",
+   "title": "Unit 5. Look Back: Sports and Words",
+   "points": [
+    "Вид спорту можна описати за місцем, спорядженням і способом отримати очки."
+   ]
+  },
+  "95": {
+   "kind": "exercises",
+   "title": "Unit 5. Look Back: Past Passive",
+   "points": [
+    "Перетворюючи речення на пасивне, додаток роблять підметом."
+   ]
+  },
+  "96": {
+   "kind": "text",
+   "title": "Unit 5. Famous Ukrainian Athletes",
+   "points": [
+    "Брати Клички прославилися в боксі, Андрій Шевченко — у футболі.",
+    "Плавець Андрій Трусов виграв шість медалей на Паралімпіаді в Токіо.",
+    "Еліна Світоліна здобула для України першу олімпійську бронзу з тенісу.",
+    "Дар'я Білодід виграла бронзу в жіночому дзюдо, а Михайло Романчук — срібло й бронзу в плаванні."
+   ],
+   "terms": [
+    {
+     "term": "generation",
+     "def": "покоління"
+    },
+    {
+     "term": "to achieve",
+     "def": "досягати"
+    }
+   ]
+  },
+  "97": {
+   "kind": "exercises",
+   "title": "Unit 5. Look Back: Athletes",
+   "points": [
+    "У презентації про спортсмена розповідають про початок шляху, натхнення й досягнення."
+   ]
+  },
+  "98": {
+   "kind": "exercises",
+   "title": "Unit 5. Self-Check",
+   "points": [
+    "Повторюємо Past Simple Passive і спортивну лексику."
+   ]
+  },
+  "99": {
+   "kind": "intro",
+   "title": "Unit 6. What's the Matter?",
+   "points": [
+    "Розділ присвячено здоров'ю, симптомам хвороб і лікуванню.",
+    "У граматиці — Zero Conditional і Past Perfect."
+   ]
+  },
+  "100": {
+   "kind": "text",
+   "title": "Unit 6. First Aid and Emergencies",
+   "points": [
+    "Надзвичайні ситуації трапляються зненацька, тому діяти треба швидко.",
+    "Якщо людина серйозно поранена, одразу викликають швидку.",
+    "Поки швидка їде, перша допомога може врятувати життя."
+   ],
+   "terms": [
+    {
+     "term": "emergency",
+     "def": "надзвичайна ситуація"
+    },
+    {
+     "term": "ambulance",
+     "def": "швидка допомога"
+    },
+    {
+     "term": "wound",
+     "def": "рана"
+    },
+    {
+     "term": "to bleed",
+     "def": "кровоточити"
+    },
+    {
+     "term": "to breathe",
+     "def": "дихати"
+    }
+   ]
+  },
+  "101": {
+   "kind": "text",
+   "title": "Unit 6. Quiz: What to Do in an Emergency",
+   "points": [
+    "Сильну кровотечу зупиняють, міцно притиснувши рану чистою тканиною.",
+    "Якщо йде кров із носа, сідають, нахиляються вперед і стискають м'яку частину носа.",
+    "Людину, яку вдарило струмом, не торкаються, доки струм не вимкнено.",
+    "Опік охолоджують холодною водою."
+   ],
+   "terms": [
+    {
+     "term": "to choke",
+     "def": "задихатися, вдавитися"
+    },
+    {
+     "term": "burn",
+     "def": "опік"
+    }
+   ]
+  },
+  "102": {
+   "kind": "text",
+   "title": "Unit 6. Accidents: Lee and Greta",
+   "points": [
+    "Лі фарбував стелю, впав із драбини й зламав руку.",
+    "Грета під час баскетбольного матчу підвернула щиколотку й зламала ніс.",
+    "Обставини пригоди описують у Past Continuous, а саму подію — у Past Simple."
+   ],
+   "terms": [
+    {
+     "term": "ankle",
+     "def": "щиколотка"
+    },
+    {
+     "term": "ladder",
+     "def": "драбина"
+    },
+    {
+     "term": "painful",
+     "def": "болісний"
+    }
+   ],
+   "formulas": [
+    "While I was coming down, the ladder moved."
+   ]
+  },
+  "103": {
+   "kind": "text",
+   "title": "Unit 6. Vocabulary: Symptoms",
+   "points": [
+    "Про симптоми кажуть have: He has a cough.",
+    "Назви болю часто закінчуються на -ache: headache, toothache, stomachache.",
+    "Про запаморочення кажуть feel dizzy."
+   ],
+   "terms": [
+    {
+     "term": "sore throat",
+     "def": "біль у горлі"
+    },
+    {
+     "term": "rash",
+     "def": "висип"
+    },
+    {
+     "term": "bruise",
+     "def": "синець"
+    },
+    {
+     "term": "flu",
+     "def": "грип"
+    },
+    {
+     "term": "lungs",
+     "def": "легені"
+    }
+   ]
+  },
+  "104": {
+   "kind": "text",
+   "title": "Unit 6. Reading: Health Service",
+   "points": [
+    "Захворівши, спершу йдуть до місцевого лікаря.",
+    "Лікар розпитує про симптоми, міряє пульс і температуру, слухає серце та легені.",
+    "За потреби він направляє до спеціаліста.",
+    "Здоров'я бережуть рух, свіже повітря, корисна їжа та достатній сон."
+   ],
+   "terms": [
+    {
+     "term": "treatment",
+     "def": "лікування"
+    },
+    {
+     "term": "surgeon",
+     "def": "хірург"
+    },
+    {
+     "term": "disease",
+     "def": "хвороба"
+    },
+    {
+     "term": "to make an appointment",
+     "def": "записатися на прийом"
+    }
+   ]
+  },
+  "105": {
+   "kind": "exercises",
+   "title": "Unit 6. Reading: At the Doctor's",
+   "points": [
+    "Хірурги роблять операції, а медсестри доглядають пацієнтів."
+   ],
+   "terms": [
+    {
+     "term": "to prescribe",
+     "def": "призначати ліки"
+    }
+   ]
+  },
+  "106": {
+   "kind": "text",
+   "title": "Unit 6. Grammar: Zero Conditional",
+   "points": [
+    "Zero Conditional уживають для загальних істин, порад і пропозицій.",
+    "Для фактів обидві частини ставлять у Present Simple.",
+    "Щоб дати пораду, у головній частині вживають наказовий спосіб.",
+    "Кому ставлять, лише якщо речення починається з if."
+   ],
+   "formulas": [
+    "If people are ill, they call a doctor.",
+    "Stay at home if you've got flu."
+   ]
+  },
+  "107": {
+   "kind": "exercises",
+   "title": "Unit 6. Grammar: Zero Conditional",
+   "points": [
+    "Факт про людей загалом будують із Present Simple, а пораду — з наказовим способом."
+   ],
+   "formulas": [
+    "If you have a cold, drink warm milk with honey."
+   ]
+  },
+  "108": {
+   "kind": "exercises",
+   "title": "Unit 6. Listening: Feeling Better",
+   "points": [
+    "Якщо паморочиться голова, не варто нахилятися вперед."
+   ],
+   "terms": [
+    {
+     "term": "plaster",
+     "def": "пластир"
+    },
+    {
+     "term": "to prescribe",
+     "def": "призначати"
+    },
+    {
+     "term": "to take medicine",
+     "def": "приймати ліки"
+    }
+   ]
+  },
+  "109": {
+   "kind": "text",
+   "title": "Unit 6. Vocabulary: Health Phrases",
+   "points": [
+    "Застудитися — to catch a cold, викликати лікаря — to call in a doctor.",
+    "To keep fit означає підтримувати добру форму.",
+    "Рентген роблять, щоб побачити, наприклад, зламану кістку."
+   ],
+   "terms": [
+    {
+     "term": "to suffer",
+     "def": "страждати"
+    },
+    {
+     "term": "chest",
+     "def": "грудна клітка"
+    },
+    {
+     "term": "pain",
+     "def": "біль"
+    },
+    {
+     "term": "injection",
+     "def": "укол"
+    },
+    {
+     "term": "X-ray",
+     "def": "рентген"
+    }
+   ]
+  },
+  "110": {
+   "kind": "text",
+   "title": "Unit 6. Grammar: Past Perfect",
+   "points": [
+    "Past Perfect показує дію, що сталася раніше за іншу минулу дію.",
+    "Його вживають і для дії, завершеної до певного моменту в минулому.",
+    "Час утворюють за допомогою had і третьої форми дієслова.",
+    "Пізнішу з двох дій ставлять у Past Simple."
+   ],
+   "formulas": [
+    "When I got home, Mike had gone to the cinema.",
+    "I had cleaned my room before Mum came."
+   ]
+  },
+  "111": {
+   "kind": "text",
+   "title": "Unit 6. Grammar: Past Perfect Time Expressions",
+   "points": [
+    "З Past Perfect часто вживають before, after, already, just, by the time.",
+    "Після after ставлять дію, що сталася раніше.",
+    "Перед before теж стоїть раніша дія."
+   ],
+   "formulas": [
+    "After he had checked his temperature, Jim went to bed."
+   ]
+  },
+  "112": {
+   "kind": "exercises",
+   "title": "Unit 6. Grammar: Past Perfect Practice",
+   "points": [
+    "Розклад дня допомагає визначити, яка дія сталася раніше."
+   ]
+  },
+  "113": {
+   "kind": "text",
+   "title": "Unit 6. Speaking: Asking About the Problem",
+   "points": [
+    "Про самопочуття питають: What's the matter? або How are you feeling?",
+    "Про симптоми кажуть: I've got a headache або My leg hurts.",
+    "Пораду дають словом should або наказовим способом."
+   ],
+   "formulas": [
+    "You should stay in bed.",
+    "My back hurts."
+   ]
+  },
+  "114": {
+   "kind": "text",
+   "title": "Unit 6. Writing: Michael's Accident",
+   "points": [
+    "Майкл упав із велосипеда, зламав ногу й місяць не ходив до школи.",
+    "Три дні він пробув у лікарні, а потім нудьгував удома.",
+    "Доки одужав, він розгадав 150 головоломок і подивився 35 фільмів.",
+    "Він радить усім бути обережними на велосипеді."
+   ],
+   "terms": [
+    {
+     "term": "to recover",
+     "def": "одужувати"
+    }
+   ]
+  },
+  "115": {
+   "kind": "exercises",
+   "title": "Unit 6. Look Back: John's Illness",
+   "points": [
+    "Лікар призначає ліки після огляду."
+   ],
+   "terms": [
+    {
+     "term": "to cough",
+     "def": "кашляти"
+    },
+    {
+     "term": "to sneeze",
+     "def": "чхати"
+    }
+   ]
+  },
+  "116": {
+   "kind": "exercises",
+   "title": "Unit 6. Look Back: Keeping Fit",
+   "points": [
+    "Зарядка, спорт, прогулянки та фрукти з овочами допомагають бути здоровим.",
+    "Із грипом треба лишатися вдома, щоб не заразити інших."
+   ]
+  },
+  "117": {
+   "kind": "exercises",
+   "title": "Unit 6. Look Back: A Blog About an Illness",
+   "points": [
+    "Автор блогу після важкої хвороби відновлював пам'ять спеціальними вправами."
+   ],
+   "terms": [
+    {
+     "term": "to tease",
+     "def": "дражнити"
+    }
+   ]
+  },
+  "118": {
+   "kind": "exercises",
+   "title": "Unit 6. Self-Check",
+   "points": [
+    "Повторюємо частини тіла, Past Perfect і розмову з лікарем."
+   ]
+  },
+  "119": {
+   "kind": "intro",
+   "title": "Unit 7. Curtain Up!",
+   "points": [
+    "Розділ присвячено кіно, театру та акторам.",
+    "У граматиці — прислівники міри та види порівнянь."
+   ]
+  },
+  "120": {
+   "kind": "text",
+   "title": "Unit 7. Top Films: Spider-Man and The Beatles",
+   "points": [
+    "«Людина-павук» — пригодницький бойовик за мотивами коміксів.",
+    "У ньому Пітер Паркер просить допомоги в Доктора Стренджа.",
+    "Документальний фільм про «Бітлз» охоплює гастролі гурту до концерту 1966 року."
+   ],
+   "terms": [
+    {
+     "term": "foe",
+     "def": "ворог"
+    },
+    {
+     "term": "spell",
+     "def": "закляття"
+    },
+    {
+     "term": "to hit the road",
+     "def": "вирушити в дорогу"
+    }
+   ]
+  },
+  "121": {
+   "kind": "text",
+   "title": "Unit 7. Top Films: Zootopia and Wimpy Kid",
+   "points": [
+    "У «Зоотополісі» кролиця-поліціянтка та лис-шахрай разом розкривають злочин.",
+    "«Щоденник слабака» розповідає про школяра, який мріє стати популярним.",
+    "Герой щоденника записує своє життя й малює комікси."
+   ],
+   "terms": [
+    {
+     "term": "con artist",
+     "def": "шахрай"
+    },
+    {
+     "term": "to solve a crime",
+     "def": "розкрити злочин"
+    },
+    {
+     "term": "society",
+     "def": "суспільство"
+    }
+   ]
+  },
+  "122": {
+   "kind": "text",
+   "title": "Unit 7. Comments on Films",
+   "points": [
+    "Кейті любить бойовики за гострі відчуття.",
+    "Ахас вважає документальні фільми добрим способом пізнати минуле.",
+    "Шарлотту мультфільми надихають малювати власні.",
+    "Лука обирає комедії, бо любить сміятися."
+   ]
+  },
+  "123": {
+   "kind": "text",
+   "title": "Unit 7. Vocabulary: Cinema or Theatre",
+   "points": [
+    "У кінотеатрі є екран, а в театрі — сцена, завіса й балкони.",
+    "У театрі актори грають наживо.",
+    "Місця та світло є і в театрі, і в кіно."
+   ],
+   "terms": [
+    {
+     "term": "curtain",
+     "def": "завіса"
+    },
+    {
+     "term": "stage",
+     "def": "сцена"
+    },
+    {
+     "term": "screen",
+     "def": "екран"
+    },
+    {
+     "term": "seat",
+     "def": "місце"
+    }
+   ]
+  },
+  "124": {
+   "kind": "text",
+   "title": "Unit 7. Reading: Theatres in Kyiv and London",
+   "points": [
+    "Театри походять із Давньої Греції.",
+    "Національна опера в Києві названа на честь Тараса Шевченка.",
+    "Королівський оперний театр розташований у лондонському Ковент-Гардені.",
+    "Над його сценою є екран із субтитрами."
+   ],
+   "terms": [
+    {
+     "term": "opera house",
+     "def": "оперний театр"
+    },
+    {
+     "term": "staircase",
+     "def": "сходи"
+    },
+    {
+     "term": "renewal",
+     "def": "оновлення"
+    }
+   ]
+  },
+  "125": {
+   "kind": "text",
+   "title": "Unit 7. Reading: The Grand Theatre in Shanghai",
+   "points": [
+    "Увечері театр у Шанхаї сяє, наче кришталевий палац.",
+    "У ньому є три сцени й навіть бенкетна зала.",
+    "Там показують опери, мюзикли та балети — від трагедій до комедій.",
+    "У театрі історію дивляться наживо, а не на екрані."
+   ],
+   "terms": [
+    {
+     "term": "tragedy",
+     "def": "трагедія"
+    },
+    {
+     "term": "to be based on",
+     "def": "ґрунтуватися на"
+    }
+   ]
+  },
+  "126": {
+   "kind": "text",
+   "title": "Unit 7. Grammar: Adverbs of Degree",
+   "points": [
+    "Прислівники міри показують, наскільки сильною є ознака чи дія.",
+    "Зазвичай їх ставлять перед словом, якого вони стосуються.",
+    "Enough ставлять після прикметника, прислівника або дієслова.",
+    "Too означає «занадто», а very — «дуже»."
+   ],
+   "formulas": [
+    "The play was so wonderful!",
+    "This shirt isn't big enough for me."
+   ]
+  },
+  "127": {
+   "kind": "exercises",
+   "title": "Unit 7. Grammar: Describing a Picture",
+   "points": [
+    "Опис стає яскравішим із прислівниками extremely, quite, really."
+   ],
+   "formulas": [
+    "The stage is extremely large."
+   ]
+  },
+  "128": {
+   "kind": "exercises",
+   "title": "Unit 7. Listening: Awesome Actors",
+   "points": [
+    "Розповідь про актора містить дату й місце народження, початок кар'єри та фільми."
+   ],
+   "terms": [
+    {
+     "term": "leading role",
+     "def": "головна роль"
+    }
+   ]
+  },
+  "129": {
+   "kind": "text",
+   "title": "Unit 7. Vocabulary: Types of Films",
+   "points": [
+    "Мюзикл — фільм зі співами й танцями.",
+    "Історичний фільм розповідає про минуле, а наукова фантастика — часто про майбутнє.",
+    "Фільм жахів лякає, а трилер захоплює історією про злочин."
+   ],
+   "terms": [
+    {
+     "term": "science fiction",
+     "def": "наукова фантастика"
+    },
+    {
+     "term": "horror film",
+     "def": "фільм жахів"
+    },
+    {
+     "term": "entertaining",
+     "def": "розважальний"
+    },
+    {
+     "term": "depressing",
+     "def": "гнітючий"
+    }
+   ]
+  },
+  "130": {
+   "kind": "text",
+   "title": "Unit 7. Grammar: Types of Comparison",
+   "points": [
+    "Дві речі порівнюють за допомогою вищого ступеня та than.",
+    "Однаковість показує as ... as, а відмінність — not as ... as.",
+    "Like означає «схожий на», the same as — «такий самий, як».",
+    "As if означає «ніби», а rather than — «радше, ніж».",
+    "Good і bad мають особливі форми: better, the best; worse, the worst."
+   ],
+   "formulas": [
+    "Jim is as tall as Dave.",
+    "This is the biggest theatre I've been to!"
+   ]
+  },
+  "131": {
+   "kind": "exercises",
+   "title": "Unit 7. Grammar: Comparison Practice",
+   "points": [
+    "Те саме порівняння можна висловити по-різному: через not as ... as або через than."
+   ]
+  },
+  "132": {
+   "kind": "exercises",
+   "title": "Unit 7. Speaking: Going to the Cinema",
+   "points": [
+    "Запросити в кіно можна словами: Do you fancy going to the cinema tonight?"
+   ],
+   "terms": [
+    {
+     "term": "What's on?",
+     "def": "Що показують?"
+    }
+   ]
+  },
+  "133": {
+   "kind": "text",
+   "title": "Unit 7. Speaking: Impressions and Recommendations",
+   "points": [
+    "Про враження питають: What do you think of ...?",
+    "Похвалити фільм можна так: We enjoyed it. It was really exciting.",
+    "Незадоволення висловлюють так: I am not pleased with this performance.",
+    "Рекомендуючи, кажуть: It is worth seeing."
+   ],
+   "terms": [
+    {
+     "term": "performance",
+     "def": "вистава"
+    }
+   ]
+  },
+  "134": {
+   "kind": "text",
+   "title": "Unit 7. Writing: A Short Film Review",
+   "points": [
+    "У першому абзаці називають фільм, його жанр, режисера й акторів.",
+    "У другому коротко переказують сюжет.",
+    "У третьому пишуть свою думку й пояснюють її.",
+    "Тім хвалить «Матрицю» за несподіванки, гру акторів і спецефекти."
+   ],
+   "terms": [
+    {
+     "term": "review",
+     "def": "рецензія, відгук"
+    },
+    {
+     "term": "soundtrack",
+     "def": "музика до фільму"
+    }
+   ]
+  },
+  "135": {
+   "kind": "exercises",
+   "title": "Unit 7. Look Back: Theatre and Cinema",
+   "points": [
+    "Жанр фільму впізнають за його змістом і настроєм."
+   ]
+  },
+  "136": {
+   "kind": "exercises",
+   "title": "Unit 7. Look Back: One of the Best Films Ever",
+   "points": [
+    "Повторюємо прислівники міри та види порівнянь."
+   ]
+  },
+  "137": {
+   "kind": "exercises",
+   "title": "Unit 7. Look Back: Famous Cinemas",
+   "points": [
+    "У фільмі про пінгвінів Попера герой завдяки птахам знову зближується з родиною."
+   ]
+  },
+  "138": {
+   "kind": "exercises",
+   "title": "Unit 7. Self-Check",
+   "points": [
+    "Повторюємо слова про театр і кіно та вміння запрошувати."
+   ]
+  },
+  "139": {
+   "kind": "intro",
+   "title": "Unit 8. What Is There to See and to Do?",
+   "points": [
+    "Розділ присвячено англомовним країнам, столицям і визначним місцям.",
+    "У граматиці — означники та сполучники."
+   ]
+  },
+  "140": {
+   "kind": "text",
+   "title": "Unit 8. Great Britain or the UK",
+   "points": [
+    "Велика Британія — це острів, де розташовані Англія, Шотландія та Уельс.",
+    "Сполучене Королівство — офіційна назва країни, до якої входить і Північна Ірландія.",
+    "Біг-Бен, двоповерхові автобуси й червоні телефонні будки — символи саме Англії."
+   ],
+   "terms": [
+    {
+     "term": "high tea",
+     "def": "пізнє пообіднє чаювання"
+    },
+    {
+     "term": "bobby",
+     "def": "поліціянт у Британії"
+    },
+    {
+     "term": "to confuse",
+     "def": "плутати"
+    }
+   ]
+  },
+  "141": {
+   "kind": "text",
+   "title": "Unit 8. Scotland",
+   "points": [
+    "Шотландія лежить на півночі острова.",
+    "Її столиця — Единбург, а найбільше місто — Глазго.",
+    "Там розмовляють переважно англійською та шотландською.",
+    "Шотландцям не подобається, коли їх плутають з англійцями."
+   ]
+  },
+  "142": {
+   "kind": "text",
+   "title": "Unit 8. Wales and Northern Ireland",
+   "points": [
+    "Уельс відомий дощами, скелястим узбережжям і великою кількістю замків.",
+    "Кардіфф став столицею Уельсу 1955 року.",
+    "Столиця Північної Ірландії — Белфаст.",
+    "Північна Ірландія славиться природою та полями для гольфу."
+   ],
+   "terms": [
+    {
+     "term": "rugged coastline",
+     "def": "скелясте узбережжя"
+    },
+    {
+     "term": "golf course",
+     "def": "поле для гольфу"
+    }
+   ]
+  },
+  "143": {
+   "kind": "text",
+   "title": "Unit 8. Comments: Capital Cities",
+   "points": [
+    "Дмитро радить побачити в Києві Золоті ворота, Софійський собор і Хрещатик.",
+    "У Вашингтоні варто відвідати Білий дім і Національну алею.",
+    "У Нью-Делі відомі Червоний форт і храм Лотоса.",
+    "Столиця Ботсвани — Габороне."
+   ],
+   "terms": [
+    {
+     "term": "landmark",
+     "def": "визначне місце"
+    }
+   ]
+  },
+  "144": {
+   "kind": "text",
+   "title": "Unit 8. Vocabulary: Countries and Capitals",
+   "points": [
+    "Столиця Ірландії — Дублін, а Нової Зеландії — Веллінгтон.",
+    "Столиця Ямайки — Кінгстон, а Фіджі — Сува.",
+    "Столиця Канади — Оттава, а Австралії — Канберра."
+   ],
+   "terms": [
+    {
+     "term": "abroad",
+     "def": "за кордоном"
+    }
+   ]
+  },
+  "145": {
+   "kind": "text",
+   "title": "Unit 8. Reading: Around the World",
+   "points": [
+    "Тауерський міст у Лондоні розводять, щоб пропустити великі кораблі.",
+    "З оглядового колеса «Лондонське око» видно Темзу та Букінгемський палац.",
+    "Білий дім — офіційна резиденція президента США з 1800 року.",
+    "Космічна голка — вежа-символ Сіетла, відкрита 1962 року."
+   ],
+   "terms": [
+    {
+     "term": "Ferris wheel",
+     "def": "оглядове колесо"
+    },
+    {
+     "term": "memorial",
+     "def": "пам'ятник"
+    },
+    {
+     "term": "residence",
+     "def": "резиденція"
+    }
+   ]
+  },
+  "146": {
+   "kind": "exercises",
+   "title": "Unit 8. Reading: Landmarks",
+   "points": [
+    "У Королівському ботанічному саду Сіднея росте понад 27 000 різних рослин."
+   ],
+   "terms": [
+    {
+     "term": "workplace",
+     "def": "робоче місце"
+    },
+    {
+     "term": "to be dedicated to",
+     "def": "бути присвяченим"
+    }
+   ]
+  },
+  "147": {
+   "kind": "text",
+   "title": "Unit 8. Grammar: Determiners",
+   "points": [
+    "Означники стоять перед іменником і уточнюють, про що йдеться.",
+    "До них належать артиклі, вказівні та присвійні слова.",
+    "Another вживають з одниною, other — із множиною.",
+    "Others замінює іменник, тому після нього іменника немає."
+   ],
+   "formulas": [
+    "I don't need this hat. I have others.",
+    "Those castles were built in 1788."
+   ]
+  },
+  "148": {
+   "kind": "exercises",
+   "title": "Unit 8. Listening: Places in Kyiv",
+   "points": [],
+   "terms": [
+    {
+     "term": "monument",
+     "def": "пам'ятник"
+    },
+    {
+     "term": "motherland",
+     "def": "батьківщина"
+    },
+    {
+     "term": "square",
+     "def": "площа"
+    },
+    {
+     "term": "open-air",
+     "def": "просто неба"
+    },
+    {
+     "term": "to find out",
+     "def": "дізнаватися"
+    }
+   ]
+  },
+  "149": {
+   "kind": "exercises",
+   "title": "Unit 8. Listening: Bob and Anita in Kyiv",
+   "points": [
+    "У Пироговому є музей просто неба."
+   ]
+  },
+  "150": {
+   "kind": "exercises",
+   "title": "Unit 8. Vocabulary: Travelling",
+   "points": [
+    "GPS допомагає знаходити дорогу, як і паперова мапа."
+   ],
+   "terms": [
+    {
+     "term": "tour guide",
+     "def": "екскурсовод"
+    },
+    {
+     "term": "luggage",
+     "def": "багаж"
+    },
+    {
+     "term": "excursion",
+     "def": "екскурсія"
+    },
+    {
+     "term": "attraction",
+     "def": "туристична пам'ятка"
+    }
+   ]
+  },
+  "151": {
+   "kind": "text",
+   "title": "Unit 8. Grammar: Conjunctions",
+   "points": [
+    "Сполучники з'єднують слова та частини речення.",
+    "Both ... and означає «і ... і», either ... or — «або ... або».",
+    "Neither ... nor означає «ні ... ні», дієслово при цьому ствердне.",
+    "Because називає причину, а so — наслідок.",
+    "Even if означає «навіть якщо»."
+   ],
+   "formulas": [
+    "You can travel either by car or by bus.",
+    "I visited neither Edinburgh nor Glasgow."
+   ]
+  },
+  "152": {
+   "kind": "exercises",
+   "title": "Unit 8. Speaking: Places of Interest",
+   "points": [
+    "Про визначне місце розповідають, де воно, хто й коли його збудував і чим воно цікаве."
+   ]
+  },
+  "153": {
+   "kind": "text",
+   "title": "Unit 8. Writing: A Leaflet About London",
+   "points": [
+    "Рекламна листівка починається із запитання до читача.",
+    "Далі коротко описують тур: екскурсії, фотографування, історію міста.",
+    "Туристам пропонують поїздку двоповерховим автобусом і чаювання.",
+    "Наприкінці вказують готель і сайт."
+   ],
+   "terms": [
+    {
+     "term": "leaflet",
+     "def": "рекламна листівка"
+    }
+   ]
+  },
+  "154": {
+   "kind": "text",
+   "title": "Unit 8. Writing: Things to Do in London",
+   "points": [
+    "У листівці окремими списками подають пам'ятки, розваги й кафе.",
+    "Серед головних пам'яток — Британський музей, Вестмінстерське абатство та Тауер.",
+    "Серед розваг — «Лондонське око» і вистава в театрі Вест-Енду."
+   ]
+  },
+  "155": {
+   "kind": "exercises",
+   "title": "Unit 8. Look Back: Countries and Landmarks",
+   "points": [
+    "Повторюємо столиці та слова про подорожі."
+   ]
+  },
+  "156": {
+   "kind": "exercises",
+   "title": "Unit 8. Look Back: Determiners and Conjunctions",
+   "points": [
+    "Повторюємо означники та парні сполучники."
+   ]
+  },
+  "157": {
+   "kind": "exercises",
+   "title": "Unit 8. Look Back: Do You Know Kyiv?",
+   "points": [
+    "Музей мадам Тюссо в Лондоні — це музей воскових фігур."
+   ],
+   "terms": [
+    {
+     "term": "wax",
+     "def": "віск"
+    }
+   ]
+  },
+  "158": {
+   "kind": "exercises",
+   "title": "Unit 8. Self-Check",
+   "points": [
+    "Повторюємо пам'ятки, означники й сполучники."
+   ]
+  },
+  "159": {
+   "kind": "index",
+   "title": "Vocabulary List: Units 1–2",
+   "points": [
+    "Слова подано за розділами й абеткою, з вимовою та перекладом."
+   ]
+  },
+  "160": {
+   "kind": "index",
+   "title": "Vocabulary List: Units 1–2",
+   "points": [
+    "Тут є слова про школу та хатні справи."
+   ]
+  },
+  "161": {
+   "kind": "index",
+   "title": "Vocabulary List: Units 2–3",
+   "points": [
+    "Тут є слова про побутову техніку та кухню."
+   ]
+  },
+  "162": {
+   "kind": "index",
+   "title": "Vocabulary List: Unit 3",
+   "points": [
+    "Тут є слова про їжу та приготування страв."
+   ]
+  },
+  "163": {
+   "kind": "index",
+   "title": "Vocabulary List: Unit 4",
+   "points": [
+    "Тут є слова про свята й традиції."
+   ]
+  },
+  "164": {
+   "kind": "index",
+   "title": "Vocabulary List: Unit 4",
+   "points": [
+    "Продовження слів про свята."
+   ]
+  },
+  "165": {
+   "kind": "index",
+   "title": "Vocabulary List: Units 4–5",
+   "points": [
+    "Тут починаються слова про спорт."
+   ]
+  },
+  "166": {
+   "kind": "index",
+   "title": "Vocabulary List: Unit 5",
+   "points": [
+    "Продовження слів про спорт."
+   ]
+  },
+  "167": {
+   "kind": "index",
+   "title": "Vocabulary List: Unit 5",
+   "points": [
+    "Завершення слів про спорт."
+   ]
+  },
+  "168": {
+   "kind": "index",
+   "title": "Vocabulary List: Unit 6",
+   "points": [
+    "Тут є слова про здоров'я."
+   ]
+  },
+  "169": {
+   "kind": "index",
+   "title": "Vocabulary List: Units 6–7",
+   "points": [
+    "Завершення слів про здоров'я та початок слів про кіно."
+   ]
+  },
+  "170": {
+   "kind": "index",
+   "title": "Vocabulary List: Units 7–8",
+   "points": [
+    "Тут є слова про театр і кіно."
+   ]
+  },
+  "171": {
+   "kind": "index",
+   "title": "Vocabulary List: Unit 8",
+   "points": [
+    "Тут є назви міст, країн і визначних місць."
+   ]
+  },
+  "172": {
+   "kind": "index",
+   "title": "Vocabulary List: Unit 8",
+   "points": [
+    "Продовження слів про подорожі."
+   ]
+  },
+  "173": {
+   "kind": "index",
+   "title": "Vocabulary List: Unit 8",
+   "points": [
+    "Завершення словника."
+   ]
+  },
+  "174": {
+   "kind": "index",
+   "title": "Irregular Verbs: A–L",
+   "points": [
+    "У таблиці три форми дієслова та переклад.",
+    "Форми неправильних дієслів вивчають напам'ять."
+   ]
+  },
+  "175": {
+   "kind": "index",
+   "title": "Irregular Verbs: L–W",
+   "points": [
+    "У put усі три форми однакові.",
+    "Read пишуть однаково, але в минулому часі вимовляють інакше."
+   ]
+  },
+  "176": {
+   "kind": "empty",
+   "title": "Вихідні дані",
+   "points": [
+    "Відомості про видавництво та наклад."
+   ]
+  },
+  "177": {
+   "kind": "text",
+   "title": "American and British English",
+   "points": [
+    "Деякі предмети в Америці та Британії називають по-різному.",
+    "Квартира в Америці — apartment, а в Британії — flat.",
+    "Ліфт в Америці — elevator, а в Британії — lift.",
+    "Осінь в Америці — fall, а в Британії — autumn.",
+    "Печиво в Америці — cookie, а в Британії — biscuit."
+   ]
+  }
+ }
+}
